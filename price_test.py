@@ -67,14 +67,18 @@ def atb(p):
             hit.append(f"{t.group(2).strip()} — {pr.group(1)} грн (https://www.atbmarket.com{t.group(1)})")
     return "; ".join(hit[:2]) or "збігів немає"
 
-lines = ["# Результат перевірки цін", ""]
-for p in PRODUCTS:
-    lines.append(f"## {p['name']}")
-    for label, fn in (("zakaz.ua", zakaz), ("Сільпо", silpo), ("АТБ", atb)):
-        try:
-            res = fn(p)
-        except Exception as e:
-            res = f"ПОМИЛКА: {e}"
-        lines.append(f"- **{label}:** {res}")
-    lines.append("")
-print("\n".join(lines))
+def main():
+    lines = ["# Результат перевірки цін", ""]
+    for p in PRODUCTS:
+        lines.append(f"## {p['name']}")
+        for label, fn in (("zakaz.ua", zakaz), ("Сільпо", silpo), ("АТБ", atb)):
+            try:
+                res = fn(p)
+            except Exception as e:
+                res = f"ПОМИЛКА: {e}"
+            lines.append(f"- **{label}:** {res}")
+        lines.append("")
+    print("\n".join(lines))
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,11 @@
+name: discover
+on:
+  push:
+    paths: [discover.py, .github/workflows/discover.yml]
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u discover.py

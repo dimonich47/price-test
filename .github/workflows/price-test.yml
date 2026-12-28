@@ -1,12 +1,13 @@
-name: price-test
-on: [push, workflow_dispatch]
+name: discover
+on:
+  push:
+    paths: [discover.py, items.json]
 permissions:
   contents: read
 jobs:
-  test:
+  discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: python3 price_test.py | tee -a "$GITHUB_STEP_SUMMARY"
-      - run: python3 atb_probe.py
+      - run: python3 -u discover.py

@@ -43,7 +43,8 @@ def main():
             if hit and hit[1]:
                 title, price, url = hit
                 offers.append({"store": link["store"], "title": title, "url": url, "exact": link["exact"],
-                               "price": round(float(price) * link.get("factor", 1), 2), "date": today})
+                               "price": round(float(price) * link.get("factor", 1), 2), "date": today,
+                               **({"per": link["per"]} if "per" in link else {})})
                 fresh += 1
             else:
                 # не знайдено сьогодні: лишаємо попередню ціну з її датою

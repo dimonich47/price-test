@@ -544,7 +544,8 @@
     "q": "лічі",
     "exact": true,
     "factor": 10.0,
-    "title": "Лічі"
+    "title": "Лічі",
+    "per": "кг"
    }
   ]
  },
@@ -593,7 +594,8 @@
     "q": "мандарин",
     "exact": false,
     "factor": 10.0,
-    "title": "Мандарин, Іспанія"
+    "title": "Мандарин, Іспанія",
+    "per": "кг"
    }
   ]
  },
@@ -641,6 +643,360 @@
     "q": "квасоля червона консервована",
     "exact": false,
     "title": "Квасоля «Верес» червона"
+   }
+  ]
+ },
+ "11d8bda4-90fe-45d8-bdb6-7bb385b27e29": {
+  "name": "Соєвий соус «Премія» пастеризований, 960 мл",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "sous-soievyi-bonsai-klasychnyi-915345",
+    "q": "соєвий соус 1 л",
+    "exact": false,
+    "title": "Соус соєвий Bonsai класичний [1000мл]"
+   }
+  ]
+ },
+ "122d748b-ff29-480a-b0f1-58891d006a97": {
+  "name": "Сир м'який Lazur золотистий з пліснявою 50% (Польща), ваговий",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-makij-100g-lazur-golubij-z-plisnavou-50",
+    "q": "Лазур",
+    "exact": false,
+    "title": "Сир м'який 100г Lazur Голубий з пліснявою 50%"
+   }
+  ]
+ },
+ "25bdb013-1aaa-4d37-84a5-1365238e4096": {
+  "name": "Рис шліфований пропарений довгозернистий у пакетиках",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "krupa-05-kg-svoa-linia-ris-dovgozernistij-proparenij-4-h-125g",
+    "q": "рис Своя лінія пропарений",
+    "exact": true,
+    "title": "Крупа 0,5 кг Своя Лінія рис довгозернистий пропарений 4 х 125г"
+   }
+  ]
+ },
+ "272195d4-a5e6-4432-b3b7-cde083f1ac40": {
+  "name": "Квасоля органічна чорна",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "kvasolia-ekorod-chorna-organichna-1028036",
+    "q": "квасоля чорна Екород",
+    "exact": true,
+    "title": "Квасоля Екород чорна органічна"
+   }
+  ]
+ },
+ "29bf701e-def7-4464-9ba3-8bf010a1c129": {
+  "name": "Соус для смаження «Пад Тай» Торчин, 65 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "sous-dlia-smazhennia-torchyn-pad-tai-1021692",
+    "q": "Пад Тай Торчин",
+    "exact": true,
+    "title": "Соус для смаження Торчин Пад Тай"
+   }
+  ]
+ },
+ "36ee1a18-613b-408a-ad59-0757324988ac": {
+  "name": "Крем з печінки тріски Royal Fish",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "konservi-100-g-svoa-linia-pastet-z-pecinkou-ta-ikrou-triski-zb",
+    "q": "печінка тріски",
+    "exact": false,
+    "title": "Консерви 100 г Своя Лінія паштет з печінкою та ікрою тріски з/б"
+   }
+  ]
+ },
+ "38a58c6e-135b-4d88-88d4-2ee016ecc7e5": {
+  "name": "Суха локшина удон (японська)",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "lokshyna-pshenychna-udon-477927",
+    "q": "удон",
+    "exact": false,
+    "title": "Локшина пшенична Udon"
+   }
+  ]
+ },
+ "3f612250-fae7-431a-ab69-665caf36a1b8": {
+  "name": "Масло солодковершкове селянське «Фаворит» 73%, 180 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "maslo-solodkovershkove-povna-chasha-selianske-72-6-978679",
+    "q": "масло селянське 73",
+    "exact": false,
+    "title": "Масло солодковершкове «Повна Чаша»® Селянське 72,6% [180г]"
+   }
+  ]
+ },
+ "53d4f9b7-2c3e-44c2-93db-e8ec207e2003": {
+  "name": "Нут органічний",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "nut-feels-good-856895",
+    "q": "нут 400",
+    "exact": false,
+    "title": "Нут Feels good [400г]"
+   }
+  ]
+ },
+ "547feb76-0a7e-4847-a1b6-5710f7c7afd8": {
+  "name": "Макарони Фузіллі №57",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "vyroby-makaronni-pasta-zara-spirali-15685",
+    "q": "фузіллі",
+    "exact": false,
+    "title": "Вироби макаронні Pasta Zara спіралі [500г]"
+   }
+  ]
+ },
+ "5c30c52c-ee7c-4556-9a21-6bbc4f3d97a2": {
+  "name": "Кукурудза суперсолодка консервована",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "kukurudza-340-g-de-luxe-foodsgoods-selected-supersolodka-zb",
+    "q": "кукурудза 340",
+    "exact": false,
+    "title": "Кукурудза 340 г De Luxe Foods&Goods Selected суперсолодка з/б"
+   }
+  ]
+ },
+ "6499bb9b-1d15-4d0e-be2e-3752de2e0f74": {
+  "name": "Хліб тостовий «Super Toast» світлий нарізний",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "khlib-kyivkhlib-tostovyi-svitlyi-narizanyi-764208",
+    "q": "Київхліб тостовий",
+    "exact": true,
+    "title": "Хліб «Київхліб» тостовий світлий нарізаний [350г]"
+   }
+  ]
+ },
+ "65270b44-1d17-4d59-83fe-69d8ec6b0bb5": {
+  "name": "Гранат",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "granat-1gat",
+    "q": "гранат",
+    "exact": true,
+    "title": "Гранат",
+    "per": "кг"
+   },
+   {
+    "store": "silpo",
+    "slug": "granat-24",
+    "q": "гранат",
+    "exact": true,
+    "title": "Гранат [100г]",
+    "factor": 10,
+    "per": "кг"
+   }
+  ]
+ },
+ "78520414-9e3b-4fd3-90a0-4e39c5fcde1f": {
+  "name": "Вермішель швидкого приготування зі смаком яловичини",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "vermishel-shvydkogo-prygotuvannia-povna-chasha-zi-smakom-ialovychyny-598110",
+    "q": "вермішель Мівіна яловичина",
+    "exact": false,
+    "title": "Вермішель швидкого приготування «Повна Чаша»® зі смаком яловичини [60г]"
+   }
+  ]
+ },
+ "7f4d431d-f8c3-46f2-a1dd-96db84deeb13": {
+  "name": "Кисломолочний сир MімiMilk 0,2% жиру, 185 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "syr-kyslomolochnyi-mimimilk-0-2-913406",
+    "q": "MiMiMilk 0,2",
+    "exact": true,
+    "title": "Сир кисломолочний MiMiMilk 0,2% [185г]"
+   }
+  ]
+ },
+ "8980a826-7c49-43c3-b437-bb697178405a": {
+  "name": "Банани",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "banan-1-gat",
+    "q": "банан",
+    "exact": true,
+    "title": "Банан",
+    "per": "кг"
+   },
+   {
+    "store": "silpo",
+    "slug": "banan-32485",
+    "q": "банан",
+    "exact": true,
+    "title": "Банан [100г]",
+    "factor": 10,
+    "per": "кг"
+   }
+  ]
+ },
+ "8c1649d3-7b2f-45d8-bc25-c1abf6ffdf84": {
+  "name": "Сир пухкий Łaciaty натуральний (Лацьяти, термізований)",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "pasta-sirkova-150g-laciaty-verskovij-575",
+    "q": "Laciaty",
+    "exact": false,
+    "title": "Паста сиркова 150г Laciaty вершковий 57,5%"
+   }
+  ]
+ },
+ "8fba2667-ee2c-45fa-957a-8def876a10a5": {
+  "name": "Крем-сир Original «Біло» (Bilo), контейнер",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "krem-syr-bilo-original-55-1002027",
+    "q": "сир Біло вершковий",
+    "exact": true,
+    "title": "Крем-сир Біло Original 55% [160г]"
+   }
+  ]
+ },
+ "a595a101-c388-4fde-a3e5-ae563fe34d40": {
+  "name": "Чорна ікра VOMOND (банка, термін придатності до 04.11.2027)",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "ikra-110g-vomond-osetr-imitovana-skbanka",
+    "q": "ікра VOMOND",
+    "exact": true,
+    "title": "Ікра 110г VOMOND Осетр імітована ск/банка"
+   }
+  ]
+ },
+ "a5a35189-f367-4f07-a47a-5b241facd005": {
+  "name": "Апельсин",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "apelsin-vag-1-gat",
+    "q": "апельсин",
+    "exact": true,
+    "title": "Апельсин",
+    "per": "кг"
+   },
+   {
+    "store": "silpo",
+    "slug": "apelsyn-32546",
+    "q": "апельсин",
+    "exact": true,
+    "title": "Апельсин [100г]",
+    "factor": 10,
+    "per": "кг"
+   }
+  ]
+ },
+ "a80ae296-1ea9-4508-8fde-596c3b5a5598": {
+  "name": "Ковбаса сиров'ялена «Золотиста» нарізана, М'ясна лавка (Своя Лінія), 80 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "kovbasa-80-g-masna-lavkasvoa-linia-zolotista-narizka-sv",
+    "q": "ковбаса Золотиста нарізка",
+    "exact": true,
+    "title": "Ковбаса 80 г М'ясна лавка/Своя лінія Золотиста нарізка с/в"
+   }
+  ]
+ },
+ "b65a2c05-a063-43b4-a15e-a946740728af": {
+  "name": "Крем-сир Premialle зі смаком блакитного сиру, 160 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "krem-syr-premialle-zi-smakom-blakytnogo-syru-50-1040645",
+    "q": "Premialle",
+    "exact": true,
+    "title": "Крем-сир Premialle Зі смаком блакитного сиру 50%"
+   }
+  ]
+ },
+ "d005b515-aaa9-4f65-8478-49fb0905322f": {
+  "name": "Сир кисломолочний «Білоцерківський» Домашній 0% нежирний, 350 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-kislomolocnij-350-g-bilocerkivskij-nezirnij-pet",
+    "q": "Білоцерківський нежирний",
+    "exact": true,
+    "title": "Сир кисломолочний 350 г Білоцерківський нежирний п/ет"
+   }
+  ]
+ },
+ "d13bf510-f7fd-4acf-b177-a413a36fcbc0": {
+  "name": "Імітована пастеризована ікра «Лосось» ДеньУДень, 110 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "ikra-110g-den-u-den-losos-imitovana-skbanka",
+    "q": "ікра лосось імітована",
+    "exact": true,
+    "title": "Ікра 110г День у День Лосось імітована ск/банка"
+   }
+  ]
+ },
+ "d6a265a6-ee5c-4734-8228-2d0b5a24199b": {
+  "name": "В'ялені сливи (чорнослив) «Щедрі лани», 100% натуральні, у баночці з крафтовим паперовим пакуванням",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "cornosliv-200g-svoa-linia-susenij-bez-kistocki",
+    "q": "чорнослив",
+    "exact": false,
+    "title": "Чорнослив 200г Своя лінія сушений без кісточки"
+   }
+  ]
+ },
+ "d7b7bca4-ce8b-4267-8540-a0e794f2bc5a": {
+  "name": "Спагеті цільнозернові органічні Combino",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "makvir-05kg-de-luxe-foodsgoods-selected-spageti-cilnozernovi-mup",
+    "q": "спагеті цільнозернові",
+    "exact": false,
+    "title": "Мак.вир. 0,5кг De Luxe Foods&Goods Selected Спагеті цільнозернові м/уп"
+   }
+  ]
+ },
+ "ffb3a3f5-1e62-499f-867f-34e56011b575": {
+  "name": "Часниковий соус Ascania, 305 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "sous-askaniia-chasnykovyi-pliashka-935793",
+    "q": "Ascania часниковий",
+    "exact": true,
+    "title": "Соус Асканія Часниковий пляшка [300мл]"
    }
   ]
  }

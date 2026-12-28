@@ -456,7 +456,8 @@
     "url": "https://silpo.ua/product/lichi-179876",
     "exact": true,
     "price": 359.0,
-    "date": "2026-12-28"
+    "date": "2026-12-28",
+    "per": "кг"
    }
   ],
   "cea5b723-6ad7-404c-a22e-188a11f4dccd": [
@@ -496,7 +497,8 @@
     "url": "https://silpo.ua/product/mandaryn-ispaniia-142338",
     "exact": false,
     "price": 184.0,
-    "date": "2026-12-28"
+    "date": "2026-12-28",
+    "per": "кг"
    }
   ],
   "f3d93e63-d69b-4ec8-9452-61687c7a42af": [
@@ -536,6 +538,306 @@
     "url": "https://silpo.ua/product/kvasolia-veres-chervona-820106",
     "exact": false,
     "price": 72.49,
+    "date": "2026-12-28"
+   }
+  ],
+  "11d8bda4-90fe-45d8-bdb6-7bb385b27e29": [
+   {
+    "store": "silpo",
+    "title": "Соус соєвий Bonsai класичний",
+    "url": "https://silpo.ua/product/sous-soievyi-bonsai-klasychnyi-915345",
+    "exact": false,
+    "price": 129.0,
+    "date": "2026-12-28"
+   }
+  ],
+  "122d748b-ff29-480a-b0f1-58891d006a97": [
+   {
+    "store": "atb",
+    "title": "Сир м'який 100г Lazur Голубий з пліснявою 50%",
+    "url": "https://www.atbmarket.com/product/sir-makij-100g-lazur-golubij-z-plisnavou-50",
+    "exact": false,
+    "price": 66.9,
+    "date": "2026-12-28"
+   }
+  ],
+  "25bdb013-1aaa-4d37-84a5-1365238e4096": [
+   {
+    "store": "atb",
+    "title": "Крупа 0,5 кг Своя Лінія рис довгозернистий пропарений 4 х 125г",
+    "url": "https://www.atbmarket.com/product/krupa-05-kg-svoa-linia-ris-dovgozernistij-proparenij-4-h-125g",
+    "exact": true,
+    "price": 53.9,
+    "date": "2026-12-28"
+   }
+  ],
+  "272195d4-a5e6-4432-b3b7-cde083f1ac40": [
+   {
+    "store": "silpo",
+    "title": "Квасоля Екород чорна органічна",
+    "url": "https://silpo.ua/product/kvasolia-ekorod-chorna-organichna-1028036",
+    "exact": true,
+    "price": 139.0,
+    "date": "2026-12-28"
+   }
+  ],
+  "29bf701e-def7-4464-9ba3-8bf010a1c129": [
+   {
+    "store": "silpo",
+    "title": "Соус для смаження Торчин Пад Тай",
+    "url": "https://silpo.ua/product/sous-dlia-smazhennia-torchyn-pad-tai-1021692",
+    "exact": true,
+    "price": 49.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "36ee1a18-613b-408a-ad59-0757324988ac": [
+   {
+    "store": "atb",
+    "title": "Консерви 100 г Своя Лінія паштет з печінкою та ікрою тріски з/б",
+    "url": "https://www.atbmarket.com/product/konservi-100-g-svoa-linia-pastet-z-pecinkou-ta-ikrou-triski-zb",
+    "exact": false,
+    "price": 107.5,
+    "date": "2026-12-28"
+   }
+  ],
+  "38a58c6e-135b-4d88-88d4-2ee016ecc7e5": [
+   {
+    "store": "silpo",
+    "title": "Локшина пшенична Udon",
+    "url": "https://silpo.ua/product/lokshyna-pshenychna-udon-477927",
+    "exact": false,
+    "price": 33.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "3f612250-fae7-431a-ab69-665caf36a1b8": [
+   {
+    "store": "silpo",
+    "title": "Масло солодковершкове «Повна Чаша»® Селянське 72,6%",
+    "url": "https://silpo.ua/product/maslo-solodkovershkove-povna-chasha-selianske-72-6-978679",
+    "exact": false,
+    "price": 78.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "53d4f9b7-2c3e-44c2-93db-e8ec207e2003": [
+   {
+    "store": "silpo",
+    "title": "Нут Feels good",
+    "url": "https://silpo.ua/product/nut-feels-good-856895",
+    "exact": false,
+    "price": 76.49,
+    "date": "2026-12-28"
+   }
+  ],
+  "547feb76-0a7e-4847-a1b6-5710f7c7afd8": [
+   {
+    "store": "silpo",
+    "title": "Вироби макаронні Pasta Zara спіралі",
+    "url": "https://silpo.ua/product/vyroby-makaronni-pasta-zara-spirali-15685",
+    "exact": false,
+    "price": 57.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "5c30c52c-ee7c-4556-9a21-6bbc4f3d97a2": [
+   {
+    "store": "atb",
+    "title": "Кукурудза 340 г De Luxe Foods&Goods Selected суперсолодка з/б",
+    "url": "https://www.atbmarket.com/product/kukurudza-340-g-de-luxe-foodsgoods-selected-supersolodka-zb",
+    "exact": false,
+    "price": 35.9,
+    "date": "2026-12-28"
+   }
+  ],
+  "6499bb9b-1d15-4d0e-be2e-3752de2e0f74": [
+   {
+    "store": "silpo",
+    "title": "Хліб «Київхліб» тостовий світлий нарізаний",
+    "url": "https://silpo.ua/product/khlib-kyivkhlib-tostovyi-svitlyi-narizanyi-764208",
+    "exact": true,
+    "price": 29.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "65270b44-1d17-4d59-83fe-69d8ec6b0bb5": [
+   {
+    "store": "atb",
+    "title": "Гранат",
+    "url": "https://www.atbmarket.com/product/granat-1gat",
+    "exact": true,
+    "price": 109.95,
+    "date": "2026-12-28",
+    "per": "кг"
+   },
+   {
+    "store": "silpo",
+    "title": "Гранат",
+    "url": "https://silpo.ua/product/granat-24",
+    "exact": true,
+    "price": 184.0,
+    "date": "2026-12-28",
+    "per": "кг"
+   }
+  ],
+  "78520414-9e3b-4fd3-90a0-4e39c5fcde1f": [
+   {
+    "store": "silpo",
+    "title": "Вермішель швидкого приготування «Повна Чаша»® зі смаком яловичини",
+    "url": "https://silpo.ua/product/vermishel-shvydkogo-prygotuvannia-povna-chasha-zi-smakom-ialovychyny-598110",
+    "exact": false,
+    "price": 8.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "7f4d431d-f8c3-46f2-a1dd-96db84deeb13": [
+   {
+    "store": "silpo",
+    "title": "Сир кисломолочний MiMiMilk 0,2%",
+    "url": "https://silpo.ua/product/syr-kyslomolochnyi-mimimilk-0-2-913406",
+    "exact": true,
+    "price": 44.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "8980a826-7c49-43c3-b437-bb697178405a": [
+   {
+    "store": "atb",
+    "title": "Банан",
+    "url": "https://www.atbmarket.com/product/banan-1-gat",
+    "exact": true,
+    "price": 77.9,
+    "date": "2026-12-28",
+    "per": "кг"
+   },
+   {
+    "store": "silpo",
+    "title": "Банан",
+    "url": "https://silpo.ua/product/banan-32485",
+    "exact": true,
+    "price": 87.4,
+    "date": "2026-12-28",
+    "per": "кг"
+   }
+  ],
+  "8c1649d3-7b2f-45d8-bc25-c1abf6ffdf84": [
+   {
+    "store": "atb",
+    "title": "Паста сиркова 150г Laciaty вершковий 57,5%",
+    "url": "https://www.atbmarket.com/product/pasta-sirkova-150g-laciaty-verskovij-575",
+    "exact": false,
+    "price": 74.9,
+    "date": "2026-12-28"
+   }
+  ],
+  "8fba2667-ee2c-45fa-957a-8def876a10a5": [
+   {
+    "store": "silpo",
+    "title": "Крем-сир Біло Original 55%",
+    "url": "https://silpo.ua/product/krem-syr-bilo-original-55-1002027",
+    "exact": true,
+    "price": 62.99,
+    "date": "2026-12-28"
+   }
+  ],
+  "a595a101-c388-4fde-a3e5-ae563fe34d40": [
+   {
+    "store": "atb",
+    "title": "Ікра 110г VOMOND Осетр імітована ск/банка",
+    "url": "https://www.atbmarket.com/product/ikra-110g-vomond-osetr-imitovana-skbanka",
+    "exact": true,
+    "price": 51.3,
+    "date": "2026-12-28"
+   }
+  ],
+  "a5a35189-f367-4f07-a47a-5b241facd005": [
+   {
+    "store": "atb",
+    "title": "Апельсин",
+    "url": "https://www.atbmarket.com/product/apelsin-vag-1-gat",
+    "exact": true,
+    "price": 74.95,
+    "date": "2026-12-28",
+    "per": "кг"
+   },
+   {
+    "store": "silpo",
+    "title": "Апельсин",
+    "url": "https://silpo.ua/product/apelsyn-32546",
+    "exact": true,
+    "price": 89.0,
+    "date": "2026-12-28",
+    "per": "кг"
+   }
+  ],
+  "a80ae296-1ea9-4508-8fde-596c3b5a5598": [
+   {
+    "store": "atb",
+    "title": "Ковбаса 80 г М'ясна лавка/Своя лінія Золотиста нарізка с/в",
+    "url": "https://www.atbmarket.com/product/kovbasa-80-g-masna-lavkasvoa-linia-zolotista-narizka-sv",
+    "exact": true,
+    "price": 51.7,
+    "date": "2026-12-28"
+   }
+  ],
+  "b65a2c05-a063-43b4-a15e-a946740728af": [
+   {
+    "store": "silpo",
+    "title": "Крем-сир Premialle Зі смаком блакитного сиру 50%",
+    "url": "https://silpo.ua/product/krem-syr-premialle-zi-smakom-blakytnogo-syru-50-1040645",
+    "exact": true,
+    "price": 114.0,
+    "date": "2026-12-28"
+   }
+  ],
+  "d005b515-aaa9-4f65-8478-49fb0905322f": [
+   {
+    "store": "atb",
+    "title": "Сир кисломолочний 350 г Білоцерківський нежирний п/ет",
+    "url": "https://www.atbmarket.com/product/sir-kislomolocnij-350-g-bilocerkivskij-nezirnij-pet",
+    "exact": true,
+    "price": 66.9,
+    "date": "2026-12-28"
+   }
+  ],
+  "d13bf510-f7fd-4acf-b177-a413a36fcbc0": [
+   {
+    "store": "atb",
+    "title": "Ікра 110г День у День Лосось імітована ск/банка",
+    "url": "https://www.atbmarket.com/product/ikra-110g-den-u-den-losos-imitovana-skbanka",
+    "exact": true,
+    "price": 34.2,
+    "date": "2026-12-28"
+   }
+  ],
+  "d6a265a6-ee5c-4734-8228-2d0b5a24199b": [
+   {
+    "store": "atb",
+    "title": "Чорнослив 200г Своя лінія сушений без кісточки",
+    "url": "https://www.atbmarket.com/product/cornosliv-200g-svoa-linia-susenij-bez-kistocki",
+    "exact": false,
+    "price": 86.7,
+    "date": "2026-12-28"
+   }
+  ],
+  "d7b7bca4-ce8b-4267-8540-a0e794f2bc5a": [
+   {
+    "store": "atb",
+    "title": "Мак.вир. 0,5кг De Luxe Foods&Goods Selected Спагеті цільнозернові м/уп",
+    "url": "https://www.atbmarket.com/product/makvir-05kg-de-luxe-foodsgoods-selected-spageti-cilnozernovi-mup",
+    "exact": false,
+    "price": 50.8,
+    "date": "2026-12-28"
+   }
+  ],
+  "ffb3a3f5-1e62-499f-867f-34e56011b575": [
+   {
+    "store": "silpo",
+    "title": "Соус Асканія Часниковий пляшка",
+    "url": "https://silpo.ua/product/sous-askaniia-chasnykovyi-pliashka-935793",
+    "exact": true,
+    "price": 89.99,
     "date": "2026-12-28"
    }
   ]

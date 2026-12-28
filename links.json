@@ -1,0 +1,647 @@
+{
+ "044e8311-88c1-4df1-983b-c1f2844834d4": {
+  "name": "Сир Камамбер President Naturalny",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-makij-120-g-president-kamamber-60",
+    "q": "Камамбер President",
+    "exact": true,
+    "title": "Сир м'який 120 г President Камамбер 60%"
+   }
+  ]
+ },
+ "082bfcbb-e0f6-4511-9029-e650b43ee6cc": {
+  "name": "Твердий сир Džiugas крихкий (Hard Cheese Crumbled), витримка 12 місяців",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-tverdij-100-g-dziugas-40-12-mis-podribnenij",
+    "q": "Dziugas",
+    "exact": false,
+    "title": "Сир твердий 100 г Dziugas 40% 12 міс. подрібнений"
+   }
+  ]
+ },
+ "085976b4-35cc-485b-8689-727c938f5cc8": {
+  "name": "Вершки Danone Простонаше 10% 200 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "verski-200-g-prostonase-sterilizovani-10-tetra-brik",
+    "q": "вершки Простонаше 10%",
+    "exact": true,
+    "title": "Вершки 200 г ПростоНаше стерилізовані 10% тетра-брік"
+   }
+  ]
+ },
+ "0f74dedd-a090-4936-b5ae-60118720cfbc": {
+  "name": "Червона сочевиця",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "socevica-05-kg-attuale-cervona",
+    "q": "сочевиця червона",
+    "exact": false,
+    "title": "Сочевиця 0,5 кг Attuale червона"
+   }
+  ]
+ },
+ "0fad413b-8bc0-4550-8375-d66a5dcc1d76": {
+  "name": "Крупа гречана ядриця швидкорозварювана, ґатунок перший",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "krupa-1-kg-rozumnij-vibir-grecana",
+    "q": "крупа гречана",
+    "exact": true,
+    "title": "Крупа 1 кг Розумний вибір гречана"
+   }
+  ]
+ },
+ "0ff5cb49-13de-44f4-90e5-6d6c107bea01": {
+  "name": "Соус «Бургер Чіз» Торчин Street Food, 200 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sous-200g-torcin-burger",
+    "q": "соус Торчин Бургер",
+    "exact": true,
+    "title": "Соус 200г Торчин Бургер"
+   }
+  ]
+ },
+ "15bff071-6c7d-4ab1-9f6c-8cdc0b7a35eb": {
+  "name": "Ананаси консервовані кільцями в сиропі",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "ananas-kiltsiamy-premiia-v-legkomu-syropi-266447",
+    "q": "ананаси кільця",
+    "exact": false,
+    "title": "Ананас кільцями «Премія»® в легкому сиропі"
+   }
+  ]
+ },
+ "193b9994-7b0b-4246-9852-042f258a69ec": {
+  "name": "Вершковий сир Hochland Almette (збитий)",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-verskovij-150g-hochland-almette-bez-laktozi-65-pstakan-polsa",
+    "q": "Almette вершковий",
+    "exact": false,
+    "title": "Сир вершковий 150г Hochland Almette без лактози 65% п/стакан Польща"
+   }
+  ]
+ },
+ "1f4e5fec-61f3-4ca1-bc7b-b138451e955b": {
+  "name": "Сир розсільний Моцарелла Vesna, 100 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-makij-100g-vesna-moccarella-v-rozsoli-45-pet",
+    "q": "моцарела Vesna",
+    "exact": true,
+    "title": "Сир м'який 100г  Vesna Моццарелла в розсолі  45% п/ет"
+   }
+  ]
+ },
+ "23354fa6-28c2-4e60-a883-c1bebabe26cf": {
+  "name": "Томати чері сливка свіжі Azura, 250 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "tomat-gordii-cherri-979172",
+    "q": "томати чері",
+    "exact": false,
+    "title": "Томат Гордій Черрі"
+   }
+  ]
+ },
+ "281b505a-7c81-41dd-8fb4-8521337a3afa": {
+  "name": "Кукурудза цукрова консервована NOVUS",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "kukurudza-silpo-tsukrova-konservovana-vakuumovana-1044146",
+    "q": "кукурудза консервована Novus",
+    "exact": false,
+    "title": "Кукурудза Сільпо цукрова консервована вакуумована"
+   }
+  ]
+ },
+ "2a202489-803a-47ff-bffc-9c1a24de7a8c": {
+  "name": "Курячі яйця",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "ajce-kurace-10-st-svoa-linia-1-kategoria-fas",
+    "q": "яйця курячі",
+    "exact": false,
+    "factor": 0.1,
+    "title": "Яйце куряче 10 шт Своя лінія 1 категорія фас"
+   }
+  ]
+ },
+ "3695a972-4a51-4a11-9f22-7c11b1d78649": {
+  "name": "Лосось подрібнений з овочами у власному соку (консерви)",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "konservi-240-g-riga-gold-losos-podribnenij-z-ovocami-u-vlasnomu-soku-zb",
+    "q": "лосось консерва",
+    "exact": true,
+    "title": "Консерви 230 г Riga Gold Лосось подрібнений з овочами у власному соку з/б"
+   }
+  ]
+ },
+ "3aa88a44-6c0c-40bc-b574-2409447d6ffd": {
+  "name": "Активіа Біфідойогурт питний Полуниця-чіа 1,2% (Danone), 260 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "bifidojogurt-260-g-aktivia-polunica-cia-12-pbut",
+    "q": "Активіа полуниця чіа",
+    "exact": true,
+    "title": "Біфідойогурт 260 г Активіа Полуниця-чіа 1,2% п/бут"
+   }
+  ]
+ },
+ "3ecf3f9a-94d7-4976-9d5a-312fb2427c0e": {
+  "name": "Кукурудза цукрова консервована з цілих зерен",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "kukurudza-340g-svoa-linia-cukrova-konservovana",
+    "q": "кукурудза консервована",
+    "exact": false,
+    "title": "Кукурудза 340г Своя лінія цукрова консервована"
+   }
+  ]
+ },
+ "41ff0ca7-5c77-4904-8c24-8bd0c13d7cf3": {
+  "name": "Крупа гречана ядриця швидкорозварювана",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "krupa-05-kg-svoa-linia-grecana-adrica-vidbirna-4h125",
+    "q": "крупа гречана",
+    "exact": false,
+    "title": "Крупа 0,5 кг Своя лінія гречана ядриця відбірна 4х125"
+   }
+  ]
+ },
+ "547356a0-3cb4-4a38-bf25-c16b874b035e": {
+  "name": "Листи для лазаньї De Luxe",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "makvir-05-kg-de-luxe-foodsgoods-selected-listi-dla-lazani",
+    "q": "листи для лазаньї",
+    "exact": true,
+    "title": "Мак.вир. 0,5 кг De Luxe Foods&Goods Selected листи для лазаньї"
+   }
+  ]
+ },
+ "5a36be67-d195-4765-91ed-197cad4c5ee0": {
+  "name": "Локшина рисова швидкого приготування Glads Discovery з соусом Том Ям",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "loksina-65-g-glads-risova-z-sousom-tom-am-mup",
+    "q": "локшина Glads",
+    "exact": true,
+    "title": "Локшина 65 г Glads рисова з соусом ТОМ Ям м/уп"
+   }
+  ]
+ },
+ "5dc2054c-6341-48f6-9f93-325c32093881": {
+  "name": "Йогурт вершковий «Грецький стиль» Lactel 7%, 230 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "jogurt-230-g-lactel-greckij-7-pstakan",
+    "q": "йогурт Lactel Грецький",
+    "exact": true,
+    "title": "Йогурт 230 г Lactel Грецький 7% п/стакан"
+   }
+  ]
+ },
+ "62b35221-8513-41c3-a763-a46cfa428cb6": {
+  "name": "Макарони Букатіні Casa della Pasta",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "vyroby-makaronni-premiia-bukatini-1009872",
+    "q": "букатіні",
+    "exact": false,
+    "title": "Вироби макаронні «Премія»® Букатіні"
+   }
+  ]
+ },
+ "6411f723-83af-4dbd-85eb-fb95900bbd96": {
+  "name": "Біфідойогурт питний Активіа Клітковина Ягоди-злаки 1,2% (Danone)",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "bifidojogurt-260-g-aktivia-klitkovina-agodi-zlaki-12-pbut",
+    "q": "Активіа ягоди злаки",
+    "exact": true,
+    "title": "Біфідойогурт 260 г Активіа Клітковина ягоди-злаки 1,2% п/бут"
+   },
+   {
+    "store": "silpo",
+    "slug": "bifidoiogurt-aktyvia-iagody-zlaky-z-klitkovynoiu-1-2-1041728",
+    "q": "Активіа ягоди злаки",
+    "exact": true,
+    "title": "Біфідойогурт Активіа ягоди-злаки з клітковиною 1,2%"
+   }
+  ]
+ },
+ "79f85d84-dcf9-4e42-aa1e-62b63d7f2d62": {
+  "name": "Фует Casademont Catalan (сиров'ялена каталонська ковбаса)",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "kovbasa-casademont-fuet-mini-ekstra-376661",
+    "q": "фует Casademont",
+    "exact": false,
+    "title": "Ковбаса Casademont «Фует» міні екстра"
+   }
+  ]
+ },
+ "80fdb542-6729-4e48-9335-da62d064e9b9": {
+  "name": "Горошок зелений консервований",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "gorosok-400g-de-luxe-foodsgoods-selected-zelenij-konservovanij",
+    "q": "горошок зелений",
+    "exact": true,
+    "title": "Горошок 400г De Luxe Foods&Goods Selected зелений консервований"
+   }
+  ]
+ },
+ "8203bbaf-4528-4a78-b5a9-ac1a7cd399bf": {
+  "name": "Плавлений сир у скибочках Hochland Toast",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-plavlenij-130-g-hochland-tost-36-plastini-pyp-polsa",
+    "q": "Hochland Toast",
+    "exact": true,
+    "title": "Сир плавлений 130 г Hochland Тост 36%, пластини п/yп Польща"
+   }
+  ]
+ },
+ "84e3ce04-7661-4287-ad49-3304552d236d": {
+  "name": "Салат свіжий (руккола), немитий, 75 г, «Ситий Двір»",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "rukola-sytyi-dvir-svizha-nemyta-992043",
+    "q": "руккола",
+    "exact": true,
+    "title": "Рукола Ситий двір свіжа немита"
+   }
+  ]
+ },
+ "89f0dbe2-4e37-4fad-9096-6703b9aae0bd": {
+  "name": "Вермішель швидкого приготування зі смаком курячого бульйону",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "vermisel-592-g-mivina-svidkogo-prigotuvanna-zi-smakom-kuracogo-buljonu",
+    "q": "Мівіна курка",
+    "exact": true,
+    "title": "Вермішель 59,2 г Мівіна швидкого приготування зі смаком курячого бульйону"
+   }
+  ]
+ },
+ "96135b31-1d61-4e91-b42d-5dc5b1f5aa1c": {
+  "name": "Сьомга слабосолона філе Norven, 210 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "somga-210g-norven-slabosolena-file-smatok-na-skiri",
+    "q": "сьомга Norven",
+    "exact": true,
+    "title": "Сьомга 210г Norven слабосолена філе-шматок на шкірі"
+   }
+  ]
+ },
+ "975964db-cdc8-4178-8f6e-0076ff56219c": {
+  "name": "Соєвий соус класичний Hokkaido Club",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sous-soevij-05l-hokkaido-club-classic",
+    "q": "соус соєвий Hokkaido",
+    "exact": false,
+    "title": "Соус соєвий 0,5л Hokkaido Club CLASSIC"
+   }
+  ]
+ },
+ "97c2d6da-fd70-4ced-9ba2-3d99a61559fc": {
+  "name": "Гірчиця «Французька» зерниста, «Своя Лінія», 190 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "gircica-190g-svoa-linia-francuzka",
+    "q": "гірчиця французька",
+    "exact": true,
+    "title": "Гірчиця 190г Своя Лінія Французька"
+   }
+  ]
+ },
+ "99e5acba-cfd2-47da-8491-65eed9648aa1": {
+  "name": "Макарони Barilla Fusilli №98",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "makaronni-vyroby-barilla-fuzilli-2123",
+    "q": "Barilla",
+    "exact": true,
+    "title": "Макаронні вироби Barilla Фузіллі"
+   }
+  ]
+ },
+ "9efed20e-fb52-4598-9d89-88cd07e0bfc3": {
+  "name": "Сир вершковий Łaciaty Protein+ легкий натуральний з високим вмістом білка",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-verskovij-135-g-laciaty-z-visokim-vmistom-bilku-200-pyp",
+    "q": "Laciaty сир",
+    "exact": true,
+    "title": "Сир вершковий 135г Laciaty з високим вмістом білку 52,5% Польща, п/yп"
+   }
+  ]
+ },
+ "a2e352c7-cab6-4630-8a92-4f2306002847": {
+  "name": "Макаронні вироби Farfalle (бантики)",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "vyroby-makaronni-premiia-farfale-z-tverdykh-sortiv-pshenytsi-943587",
+    "q": "фарфале",
+    "exact": false,
+    "title": "Вироби макаронні «Премія»® Фарфале з твердих сортів пшениці"
+   }
+  ]
+ },
+ "a538f735-71cc-4b6f-b39d-231f4b0b4f04": {
+  "name": "Молоко Галичина 2,5% жиру",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "moloko-bezlaktozne-087-kg-galicina-25-pbut",
+    "q": "молоко Галичина",
+    "exact": false,
+    "title": "Молоко безлактозне 0,87 кг Галичина 2,5% п/бут"
+   }
+  ]
+ },
+ "abe6deb2-ce88-4197-8001-c5dd8df3dc8d": {
+  "name": "Локшина швидкого приготування Oyakata Chicken Ramen зі смаком курки",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "lokshyna-shvydkogo-prygotuvannia-oyakata-ramen-zi-smakom-kurky-893877",
+    "q": "Oyakata",
+    "exact": true,
+    "title": "Локшина швидкого приготування Oyakata Рамен зі смаком курки"
+   }
+  ]
+ },
+ "ad4424a9-f74f-4a4f-916c-e4bb0c80c174": {
+  "name": "Твердий сир тертий Džiugas (Джюгас), пакет",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-tverdij-100g-dziugas-40-tertij",
+    "q": "Dziugas тертий",
+    "exact": true,
+    "title": "Сир твердий 100г Dziugas 40% тертий"
+   }
+  ]
+ },
+ "b6cdc237-4220-4d2b-a8cf-0daf1dd44f54": {
+  "name": "Рис шліфований «Камоліно Преміум» круглозернистий у пакетиках",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "krupa-05-kg-svoa-linia-ris-kruglozernistij-kamolino-4-h-125g",
+    "q": "рис Камоліно",
+    "exact": true,
+    "title": "Крупа 0,5 кг Своя Лінія рис круглозернистий Камоліно  4 х 125г"
+   }
+  ]
+ },
+ "b8d17b1a-659b-4a77-a479-35004d51be1d": {
+  "name": "Ананас шматочками в легкому сиропі Lorado",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "ananas-shmatochkamy-premiia-v-legkomu-syropi-266448",
+    "q": "ананас шматочками Lorado",
+    "exact": false,
+    "title": "Ананас шматочками «Премія»® в легкому сиропі"
+   }
+  ]
+ },
+ "b95965a0-e0f2-4fb8-bea6-e6263f0839d4": {
+  "name": "Кетчуп лагідний Ascania, 250 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "ketchup-torchyn-lagidnyi-d-p-923829",
+    "q": "кетчуп Ascania",
+    "exact": false,
+    "title": "Кетчуп Торчин лагідний д/п"
+   }
+  ]
+ },
+ "bb460b58-b8c3-4717-a0d9-cc9bca259e32": {
+  "name": "Тунець подрібнений в олії",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "konservi-185-g-svoa-linia-tunec-podribnenij-v-olii-zb",
+    "q": "тунець в олії",
+    "exact": false,
+    "title": "Консерви 185 г Своя Лінія Тунець подрiбнений в олії з/б"
+   }
+  ]
+ },
+ "c55101a9-8184-4f0d-ad75-309313943419": {
+  "name": "Сир кисломолочний нежирний «День у день», 180 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-kislomolocnij-180g-den-u-den-0-ekolin",
+    "q": "сир кисломолочний День у день",
+    "exact": true,
+    "title": "Сир кисломолочний 180г День у День 0% еколін"
+   }
+  ]
+ },
+ "c5a1c1e0-d505-4871-9813-df8c55f388bb": {
+  "name": "Макаронні вироби Рігатоні",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "makvir-05kg-de-luxe-foodsgoods-selected-rigatoni-mup",
+    "q": "рігатоні",
+    "exact": true,
+    "title": "Мак.вир. 0,5кг De Luxe Foods&Goods Selected Рігатоні м/уп"
+   }
+  ]
+ },
+ "c6422a47-60e8-4c50-a0ce-51a517a7d7d4": {
+  "name": "Бащинський Курочка Су-від: філе курячe підсолене, охолоджене (готове до вживання)",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "file-kurace-300-g-basinskij-su-vid-oholodzene-vakupak",
+    "q": "Бащинський су-від курочка",
+    "exact": true,
+    "title": "Філе куряче су-від Бащинський підсолене охолоджене 300 г"
+   }
+  ]
+ },
+ "c7b7a060-4a43-4d5d-94ff-a3c6837f83ed": {
+  "name": "Вермішель швидкого приготування Reeva зі смаком курки",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "vermisel-60-g-reeva-svidkogo-prigotuvanna-zi-smakom-kurki-mup",
+    "q": "Reeva",
+    "exact": true,
+    "title": "Вермішель 60 г REEVA швидкого приготування зі смаком курки м/уп"
+   }
+  ]
+ },
+ "c7e48929-5710-413d-b100-c7b9c2edf052": {
+  "name": "Ананас шматочками в легкому сиропі Lorado",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "ananas-shmatochkamy-premiia-v-legkomu-syropi-266448",
+    "q": "ананас шматочками Lorado",
+    "exact": false,
+    "title": "Ананас шматочками «Премія»® в легкому сиропі"
+   }
+  ]
+ },
+ "cb89549a-d8d8-48cd-93c7-1e0d9a252ea3": {
+  "name": "Лічі (свіжий плід)",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "lichi-179876",
+    "q": "лічі",
+    "exact": true,
+    "factor": 10.0,
+    "title": "Лічі"
+   }
+  ]
+ },
+ "cea5b723-6ad7-404c-a22e-188a11f4dccd": {
+  "name": "Сир м'який КОМО InSalata (Інсалата), 170 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-makij-170-g-komo-insalata-50-pvannocka",
+    "q": "Комо InSalata",
+    "exact": true,
+    "title": "Сир м'який 170 г КОМО InSalata 50% п/ванночка"
+   }
+  ]
+ },
+ "d3147d91-9105-4b5a-b14e-46c82b25ffd6": {
+  "name": "Вершки ультрапастеризовані 15% жиру «Яготинське», 200 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "verski-200g-agotinski-15",
+    "q": "вершки Яготинське 15%",
+    "exact": true,
+    "title": "Вершки 200г Яготинські 15%"
+   }
+  ]
+ },
+ "dd9f450f-9912-4c96-9917-8a54457a1c31": {
+  "name": "Сир плавлений вершковий «Комо» Тенеро, 75 г",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-plavlenij-75-g-komo-verskovij-tenero-35-folga",
+    "q": "Комо Тенеро",
+    "exact": true,
+    "title": "Сир плавлений 75 г Комо Вершковий тенеро 35% фольга"
+   }
+  ]
+ },
+ "e792ab68-94d6-4c84-9292-1bec6d249099": {
+  "name": "Мандарин",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "mandaryn-ispaniia-142338",
+    "q": "мандарин",
+    "exact": false,
+    "factor": 10.0,
+    "title": "Мандарин, Іспанія"
+   }
+  ]
+ },
+ "f3d93e63-d69b-4ec8-9452-61687c7a42af": {
+  "name": "Сир з блакитною пліснявою «Лазур Блекитни» (Lazur Błękitny)",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "sir-makij-100g-lazur-golubij-z-plisnavou-50",
+    "q": "Lazur",
+    "exact": false
+   }
+  ]
+ },
+ "fb530f0e-25ce-4506-b151-cedb66488b44": {
+  "name": "Біфідойогурт питний Активіа Клітковина Вишня-чіа, 160 г, 1,2%, Danone",
+  "links": [
+   {
+    "store": "atb",
+    "slug": "bifidojogurt-260-g-aktivia-klitkovina-visna-cia-12-pbut",
+    "q": "Активіа вишня чіа",
+    "exact": false,
+    "title": "Біфідойогурт 260 г Активіа Клітковина Вишня-Чіа 1,2% п/бут"
+   }
+  ]
+ },
+ "fe2af413-7804-4d8b-ab9f-0e495772fcf1": {
+  "name": "Соус для приготування вершково-грибний «Торчин», 180 г",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "sous-torchyn-kulinarnyi-vershkovo-grybnyi-1017564",
+    "q": "соус часниковий Ascania",
+    "exact": true,
+    "title": "Соус Торчин кулінарний вершково-грибний"
+   }
+  ]
+ },
+ "fefa5215-0b6a-4578-886f-fc0be1c2bf24": {
+  "name": "Квасоля червона консервована",
+  "links": [
+   {
+    "store": "silpo",
+    "slug": "kvasolia-veres-chervona-820106",
+    "q": "квасоля червона консервована",
+    "exact": false,
+    "title": "Квасоля «Верес» червона"
+   }
+  ]
+ }
+}
